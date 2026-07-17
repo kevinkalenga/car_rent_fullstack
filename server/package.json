@@ -19,6 +19,7 @@
     "@graphql-tools/schema": "^10.0.36",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "graphql-tag": "^2.12.7",
     "mongoose": "^9.7.4",
     "ts-node": "^10.9.2"
   }
