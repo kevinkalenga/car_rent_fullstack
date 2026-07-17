@@ -29,8 +29,8 @@ export const carTypeDefs = gql`
     }
 
     type Query {
+      getAllCars: String
     }
     
-    type Mutation {
-    }
+   
 `
