@@ -27,9 +27,32 @@ export const carTypeDefs = gql`
         createdAt: String
         updatedAt: String
     }
+    
+    input CarInput {
+      name: String!
+      description: String!
+      status: String
+      rentPerDay: Float!
+      address: String!
+      images: [String]
+      brand: String!
+      year: Int!
+      transmission: String!
+      milleage: Int!
+      power: Int!
+      seats: Int!
+      doors: Int!
+      fuelType: String!
+      category: String!
+      
+    }
 
     type Query {
-      getAllCars: String
+      getAllCars: [Car]
+    }
+    
+    type Mutation {
+      createCar(carInput:CarInput!): Car
     }
     
    
